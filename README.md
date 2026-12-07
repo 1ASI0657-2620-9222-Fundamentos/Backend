@@ -114,3 +114,20 @@ Para detener los contenedores y conservar los eventos registrados:
 ```powershell
 docker compose down
 ```
+## Postman test + token + requests
+
+```
+docker compose exec -T eventos java -cp /app/demo DemoToken
+
+http://127.0.0.1:8080/api/v1/events
+
+{
+  "title": "Darkwave Night",
+  "startsAt": "2027-11-08T22:00:00-05:00",
+  "venueId": "R01",
+  "requestedCapacity": 800
+}
+
+http://127.0.0.1:8000/venues/R01
+
+```
