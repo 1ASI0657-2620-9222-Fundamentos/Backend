@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: darkritual-eventos
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  sql:
+    init:
+      mode: always
+  mvc:
+    problemdetails:
+      enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+darkritual:
+  jwt:
+    secret: ${JWT_SECRET}
+    issuer: ${JWT_ISSUER:darkritual-demo}
+    audience: ${JWT_AUDIENCE:darkritual-eventos}
+  venues:
+    base-url: ${VENUES_BASE_URL}

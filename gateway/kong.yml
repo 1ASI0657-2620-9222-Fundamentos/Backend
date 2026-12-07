@@ -1,0 +1,14 @@
+_format_version: "3.0"
+
+services:
+  - name: recintos-dummy
+    url: http://recintos-mock:80
+    connect_timeout: 1000
+    read_timeout: 2000
+    write_timeout: 2000
+    retries: 0
+    routes:
+      - name: consultar-recintos
+        methods: [GET]
+        paths: [/venues]
+        strip_path: false

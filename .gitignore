@@ -1,0 +1,7 @@
+eventos/target/
+.env
+node_modules/
+venv/
+.env
+.DS_Store
+dist/
